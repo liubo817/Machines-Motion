@@ -1,0 +1,12 @@
+[submodule "Software/Firmware for the Electronics/Hall-Sensors"]
+	path = Software/Firmware for the Electronics/Hall-Sensors
+	url = https://github.com/Ross74655/Hall-sensors-code
+[submodule "Software/Submodules/Hall-Sensors"]
+	path = Software/Submodules/Hall-Sensors
+	url = https://github.com/Ross74655/Hall-sensors-code
+[submodule "Software/Submodules/Train-Controller"]
+	path = Software/Submodules/Train-Controller
+	url = https://github.com/takafajamh/LEGO_Train_Controller
+[submodule "Software/Submodules/Mim-Panel"]
+	path = Software/Submodules/Mim-Panel
+	url = https://github.com/DeividasPetrulis/mim-panel
