@@ -5,7 +5,7 @@ This is the main repository for the Machines in Motion project.
 This should be all the instructions needed to setup and run the project ***Experts In Trains***.
 
 ## Basics
-Startup the MQTT.
+1. Startup the MQTT.
    1. From a terminal, navigate to the folder called "mosqito".
    2. Run:
       ```
@@ -31,7 +31,7 @@ Startup the MQTT.
 
 ### Moving train via HTTP:
 1. Connect your laptop to OpenWrt
-2. Run "trains.local/command/<command>" (usually just trains.local/command/speed 1 60" or ".../speed 2 50" use speed <num> 0 to stop rapidly, stop <train num> to smooth stop)
+2. Run "trains.local/command/&lt;command&gt;" (usually just trains.local/command/speed 1 60" or ".../speed 2 50" use speed &lt;num&gt; 0 to stop rapidly, stop &lt;train num&gt; to smooth stop)
 
 
 ### Moving trains via Serial (requires connecting board and serial, maybe uploading the code): 
