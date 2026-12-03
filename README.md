@@ -20,7 +20,7 @@ This should be all the instructions needed to setup and run the project ***Exper
    3. If a terminal shows up with information saying what it is doing, then the script is working. The DNS IP address for "_TrainServer_" should have changed now. \
    _Note:_ If a terminal shows up, without briefly showing something, it did not work. The .exe file should be in the same folder as the "_internal" folder.
    
-4. Connect the webpage at ???.???.???.???
+4. Connect to the webpage at "localhost:5173" in a web browser.
 
 5. Open Rocrail (will also give project file I think, or a link) and open a correct workspace.
    1. Check in Rocrail properties that MQTT is setup (can be skipped, but go back if (?.?) does not work).
