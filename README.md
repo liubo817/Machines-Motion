@@ -14,15 +14,18 @@ This should be all the instructions needed to setup and run the project ***Exper
 
 2. Connect your PC to the OpenWrt network ("ItJustWorks" as a password).
    
-3. Check IpConfig in a terminal (or similiar on Mac) and check your IPv4 wifi address.
-   1. Go to 192.168.1.1 (OpenWrt page).
-   2. Login, the passes are pinned in ⁠machines-motion-general  (on root).
-   3. Change DNS server of TrainServer into your IP.
-
+3. Run the "RemoteSSH.exe" file provided.
+   1. Unpack the the provided .7zip package in the folder you wish to run it from.
+   2. Double-click the "RemoteSSH.exe". 
+   3. If a terminal shows up with information saying what it is doing, then the script is working. The DNS IP address for "_TrainServer_" should have changed now. \
+   _Note:_ If a terminal shows up, without briefly showing something, it did not work. The .exe file should be in the same folder as the "_internal" folder.
+   
 4. Connect the webpage at ???.???.???.???
+
 5. Open Rocrail (will also give project file I think, or a link) and open a correct workspace.
    1. Check in Rocrail properties that MQTT is setup (can be skipped, but go back if (?.?) does not work).
    2.  Click Console -> Plan on the webpage, is the plan in there? It should be.
+
 6. Plug The board into the socket.
    1. Alternatively run https://github.com/takafajamh/LEGO_Train_Controller/tree/main (and add wifi secrets from https://github.com/monii2137/LEGO_Train_Controller, remember to change the name, so it is no longer an example), start Serial in this one.
 
