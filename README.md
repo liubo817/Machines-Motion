@@ -5,27 +5,26 @@ This is the main repository for the Machines in Motion project.
 This should be all the instructions needed to setup and run the project ***Experts In Trains***.
 
 ## Basics
-1. Startup the MQTT.
+1. Startup the MQTT and webpage (https://github.com/DeividasPetrulis/mim-panel).
    1. From a terminal, navigate to the folder called "mosqito".
    2. Run:
       ```
       docker-compose up -d
       ```
 
-2. Connect your PC to the OpenWrt network ("ItJustWorks" as a password)
+2. Connect your PC to the OpenWrt network ("ItJustWorks" as a password).
    
-3. Check IpConfig (or similiar on Mac) and check your IPv4 wifi address 
-(Probably can be skipped it is 192.168.1.125 first IP)
-   1. Go to 192.168.1.1 (OpenWrt page)
-   2. Login, the passes are pinned in ⁠machines-motion-general  (on root)
-   3. Change DNS server of TrainServer into your IP
+3. Check IpConfig in a terminal (or similiar on Mac) and check your IPv4 wifi address.
+   1. Go to 192.168.1.1 (OpenWrt page).
+   2. Login, the passes are pinned in ⁠machines-motion-general  (on root).
+   3. Change DNS server of TrainServer into your IP.
 
-4. Connect the webpage, HTML or npm run (https://github.com/DeividasPetrulis/mim-panel) (docker compose does it)
-5. Open Rocrail (will also give project file I think, or a link) and open a correct workspace
-   1. Check in Rocrail properties that MQTT is setup (can be skipped, but go back if 4.2 does not work)
-   2.  Click Console -> Plan on the webpage, is the plan in there? It should be
-6. Plug The board into the socket
-   1. Alternatively run https://github.com/takafajamh/LEGO_Train_Controller/tree/main (and add wifi secrets from https://github.com/monii2137/LEGO_Train_Controller, remember to change the name, so it is no longer an example), start Serial in this one
+4. Connect the webpage at ???.???.???.???
+5. Open Rocrail (will also give project file I think, or a link) and open a correct workspace.
+   1. Check in Rocrail properties that MQTT is setup (can be skipped, but go back if (?.?) does not work).
+   2.  Click Console -> Plan on the webpage, is the plan in there? It should be.
+6. Plug The board into the socket.
+   1. Alternatively run https://github.com/takafajamh/LEGO_Train_Controller/tree/main (and add wifi secrets from https://github.com/monii2137/LEGO_Train_Controller, remember to change the name, so it is no longer an example), start Serial in this one.
 
 ## Here things can change but options!
 
