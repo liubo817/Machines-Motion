@@ -10,3 +10,6 @@
 [submodule "Software/Submodules/Mim-Panel"]
 	path = Software/Submodules/Mim-Panel
 	url = https://github.com/DeividasPetrulis/mim-panel
+[submodule "Software/Submodules/Train-Controller-With-Sensors"]
+	path = Software/Submodules/Train-Controller-With-Sensors
+	url = https://github.com/Gemta/LEGO_Train_Controller
