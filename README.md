@@ -33,7 +33,8 @@ This should be all the instructions needed to setup and run the project ***Exper
 
 ### Moving train via HTTP:
 1. Connect your laptop to OpenWrt
-2. Run "trains.local/command/&lt;command&gt;" (usually just trains.local/command/speed 1 60" or ".../speed 2 50" use speed &lt;num&gt; 0 to stop rapidly, stop &lt;train num&gt; to smooth stop)
+2. Run "trains.local/command/&lt;command&gt;" (usually just trains.local/command/speed 1 60" or ".../speed 2 50". \
+Use speed &lt;num&gt; 0 to stop rapidly, stop &lt;train num&gt; to smooth stop.
 
 
 ### Moving trains via Serial (requires connecting board and serial, maybe uploading the code): 
