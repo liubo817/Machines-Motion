@@ -12,7 +12,7 @@ This should be all the instructions needed to setup and run the project ***Exper
       docker-compose up -d
       ```
 
-2. Connect your PC to the OpenWrt network ("ItJustWorks" as a password).
+2. Connect your PC to the OpenWrt network.
    
 3. Run the "RemoteSSH.exe" file provided.
    1. Unpack the the provided .7zip package in the folder you wish to run it from.
