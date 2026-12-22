@@ -1,6 +1,3 @@
-[submodule "Software/Firmware for the Electronics/Hall-Sensors"]
-	path = Software/Firmware for the Electronics/Hall-Sensors
-	url = https://github.com/Ross74655/Hall-sensors-code
 [submodule "Software/Submodules/Hall-Sensors"]
 	path = Software/Submodules/Hall-Sensors
 	url = https://github.com/Ross74655/Hall-sensors-code
