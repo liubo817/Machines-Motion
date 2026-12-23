@@ -1,0 +1,14 @@
+#!/bin/sh /etc/rc.common
+
+EXTRA_COMMANDS="change_dns_ip"
+EXTRA_HELP="        Changes the ip addres for TrainServer."
+
+#Change dns ip
+change_dns_ip(){
+    local IP=$1
+    echo "Changing TrainServer ip to: $IP"
+    uci set dhcp.@domain\[-1].name='TrainServer'
+    uci set dhcp.@domain\[-1].ip=$IP
+
+    uci commit dhcp
+}
