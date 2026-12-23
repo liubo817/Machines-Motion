@@ -1,0 +1,68 @@
+('C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+ 'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\RemoteSSH.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\build\\RemoteSSH\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'c:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_cryptography_openssl',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_cryptography_openssl.py',
+   'PYSOURCE'),
+  ('RemoteSSH',
+   'C:\\Users\\Bruger\\OneDrive\\University\\2024-2027\\Semester 5\\Experts in '
+   'Teams\\OpenWrt\\PythonSSH\\RemoteSSH.py',
+   'PYSOURCE')],
+ 'python314.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
